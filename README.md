@@ -1,8 +1,5 @@
-# f1-project
-A Formula 1 data visualisation project comparing Lando Norris and Lewis Hamilton's podium finishes since 2019, featuring pie charts, bar charts and geographical maps of career podium achievements.
 # Formula 1 podium visualisations
-
-Jupyter notebooks that visualise Formula 1 results for Lewis Hamilton and Lando Norris, made as a coding class assignment.
+ A Jupyter-notebook project comparing Lewis Hamilton's and Lando Norris's Formula 1 results since 2019, featuring pie charts, bar charts and geographical maps of podium finishes. Made as a coding class assignment.
 
 ## Purpose and Use of the Project 
 The purpose of this project is to explore and compare the Formula 1 podium achievements of Lewis Hamilton and Lando Norris using publicly available race-result data.
