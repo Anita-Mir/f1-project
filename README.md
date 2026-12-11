@@ -4,9 +4,25 @@ A Formula 1 data visualisation project comparing Lando Norris and Lewis Hamilton
 
 Jupyter notebooks that visualise Formula 1 results for Lewis Hamilton and Lando Norris, made as a coding class assignment.
 
+## Purpose and Use of the Project 
+The purpose of this project is to explore and compare the Formula 1 podium achievements of Lewis Hamilton and Lando Norris using publicly available race-result data.
+
+The project was created as a coding class assignment to demonstrate how Python can be used for:
+
+- Accessing data from a public API
+- Cleaning and organising Formula 1 race results
+- Comparing driver performance over time
+- Creating charts and geographical visualisations
+- Communicating insights through interactive data visualisations
+
+The notebooks can be used by students, Formula 1 fans, or data visualisation learners who want to investigate driver performance and experiment with Python, pandas, NumPy, Requests, and Plotly.
+
+Results are downloaded from the [Jolpica F1 API](https://github.com/jolpica/jolpica-f1) when the notebooks are run. Because the data is retrieved live, visualisations may change as new races are added or historical data is updated.
+
 ## Notebooks
 
 | File | What it shows |
+|---|---|
 | `lando_vs_lewis_podiums.ipynb` | Lewis Hamilton vs Lando Norris podiums by country since 2019-2026 (Norris's first F1 season), as a bar chart and an animated world map. |
 | `lando_vs_lewis_race_breakdown.ipynb` | Side-by-side pie charts of Hamilton's and Norris's race finishes since 2019: wins, second places, third places, points finishes and races without points. |
 
@@ -47,3 +63,46 @@ The code in this repository is released under the [MIT License](LICENSE). The li
 ## Author
 
 Anita Mir Armandi ([@Anita-Mir](https://github.com/Anita-Mir))
+
+## How to Contribute
+Contributions are welcome. To contribute:
+
+1. Fork this repository.
+2. Create a new branch for your change.
+
+   ```bash
+   git checkout -b feature/my-improvement
+   ```
+
+3. Make your changes and commit them with a clear message.
+
+   ```bash
+   git commit -m "Describe your change"
+   ```
+
+4. Push your branch to your fork.
+
+   ```bash
+   git push origin feature/my-improvement
+   ```
+
+5. Open a pull request describing what you changed and why.
+
+## How to Cite
+
+If you use this project, its notebooks, or adapted code in an assignment, article, presentation, or other work, please cite it as follows:
+
+Mir Armandi, Anita. *F1 Project: Formula 1 Podium Visualisations*. GitHub, https://github.com/Anita-Mir/f1-project.
+
+BibTeX:
+
+```bibtex
+@misc{mirarmandi2026f1project,
+  author       = {Mir Armandi, Anita},
+  title        = {F1 Project: Formula 1 Podium Visualisations},
+  year         = {2026},
+  publisher    = {GitHub},
+  howpublished = {\url{https://github.com/Anita-Mir/f1-project}},
+  note         = {Accessed: 2026-12-11}
+}
+```
