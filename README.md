@@ -111,7 +111,7 @@ BibTeX:
 
 ## License
 
-The code in this repository is released under the [MIT License](LICENSE). The licence covers the code only, not the data or the Formula 1 names and marks.
+The code in this repository is released under the [MIT License](LICENSE). The license covers the code only, not the data or the Formula 1 names and marks.
 
 ## Author
 
