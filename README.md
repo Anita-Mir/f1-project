@@ -31,10 +31,23 @@ You need Python 3.13 and [uv](https://docs.astral.sh/uv/).
 git clone https://github.com/Anita-Mir/f1-project.git
 cd f1-project
 uv venv --python 3.13
-uv pip install ipykernel pandas numpy requests plotly nbformat
+uv pip install -r requirements.txt
+```
+
+These commands work on macOS, Linux and Windows (PowerShell). If you don't use uv, plain Python works too:
+
+```bash
+python -m venv .venv
+# macOS/Linux:
+source .venv/bin/activate
+# Windows (PowerShell):
+.venv\Scripts\Activate.ps1
+pip install -r requirements.txt
 ```
 
 Open the folder in VS Code (with the Python and Jupyter extensions), open a notebook, select the `.venv` kernel and choose **Run All**. The notebooks download their data when run, so an internet connection is needed.
+
+All required packages and their versions are listed in `requirements.txt`.
 
 ## Data
 
